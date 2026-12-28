@@ -1,0 +1,15 @@
+# Assembled binaries & object files
+*.obj
+*.OBJ
+*.exe
+*.EXE
+*.com
+*.COM
+*.map
+*.MAP
+*.lst
+*.LST
+*.o
+*.out
+.DS_Store
+Thumbs.db
